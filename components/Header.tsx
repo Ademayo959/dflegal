@@ -26,9 +26,9 @@ export default function Header() {
       <header className="fixed inset-x-0 top-0 z-30 flex items-center justify-between px-5 py-[18px] md:px-14 bg-linear-to-b from-black/70 to-black/0">
         <Link href="/" className="flex gap-2 items-center">
           <Image src={logo} alt="logo " className="h-18 w-26 max-sm:h-10 max-sm:w-18" />
-          <Link href="/" aria-label="DFLEGAL home" className="text-[16px] font-semibold tracking-[0.28em] max-sm:text-[0.9rem]">
+          <p className="text-[16px] font-semibold tracking-[0.28em] max-sm:text-[0.9rem]">
             DAYO FASEHUN LEGAL PRACTITIONERS
-          </Link>
+          </p>
         </Link>
         <button
           onClick={() => setOpen((o) => !o)}

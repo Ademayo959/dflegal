@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Header from "@/components/Header";
-import data from "@/assets/practice/data4.jpeg";
-import corporate from "@/assets/practice/corporate4.jpeg";
-import property from "@/assets/practice/property4.jpeg";
-import regulatory from "@/assets/practice/regulatory4.jpeg";
-import will from "@/assets/practice/will4.jpeg";
-import electricity from "@/assets/practice/electricity4.jpeg";
+import data from "@/assets/practice/data7.png";
+import corporate from "@/assets/practice/corporate7.png";
+import property from "@/assets/practice/property7.png";
+import regulatory from "@/assets/practice/regulatory7.png";
+import will from "@/assets/practice/will7.png";
+import electricity from "@/assets/practice/electricity7.png";
 
 export const metadata: Metadata = { title: "Practice areas | DFLEGAL" };
 
