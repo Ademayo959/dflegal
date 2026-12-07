@@ -9,7 +9,7 @@ const tenets = [
     text: "Every mandate is approached with a clear, result-oriented mindset, not just a legal process.",
   },
   {
-    title: "Meticulous",
+    title: "Meticulosity",
     text: "We pay attention to the details others miss, because in high-value transactions, detail is where value is protected—or lost.",
   },
   {

@@ -4,7 +4,7 @@ import Header from "@/components/Header";
 import data from "@/assets/practice/data7.png";
 import corporate from "@/assets/practice/corporate7.png";
 import property from "@/assets/practice/property7.png";
-import regulatory from "@/assets/practice/regulatory7.png";
+import regulatory from "@/assets/practice/regulatory7.jpeg";
 import will from "@/assets/practice/will7.png";
 import electricity from "@/assets/practice/electricity7.png";
 
